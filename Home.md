@@ -1,2 +1,1 @@
-Welcome to the libpp wiki!
-This is work in progress.
+This is a manual mirror of the polyplex wiki, for a more up to date version, go to https://git.pplex.org
